@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1,
+    "nome": "Brigadeiro",
+    "categoria": "Doce",
+    "emoji": "🍫",
+    "tempo": 20,
+    "ingredientes": [
+      "1 lata de leite condensado",
+      "1 colher de manteiga",
+      "3 colheres de chocolate em pó"
+    ],
+    "preparo": "Misture tudo em fogo baixo até desgrudar da panela. Deixe esfriar e enrole."
+  },
+  {
+    "id": 2,
+    "nome": "Omelete de queijo",
+    "categoria": "Salgado",
+    "emoji": "🍳",
+    "tempo": 10,
+    "ingredientes": [
+      "2 ovos",
+      "50 g de queijo",
+      "Sal a gosto"
+    ],
+    "preparo": "Bata os ovos, despeje na frigideira, coloque o queijo e dobre."
+  },
+  {
+    "id": 3,
+    "nome": "Arroz carreteiro",
+    "categoria": "Salgado",
+    "emoji": "🍛",
+    "tempo": 45,
+    "ingredientes": [
+      "2 xícaras de arroz",
+      "300 g de carne seca dessalgada",
+      "1 cebola"
+    ],
+    "preparo": "Refogue a carne e a cebola, junte o arroz e água e cozinhe até secar."
+  },
+  {
+    "id": 4,
+    "nome": "Bolo de cenoura",
+    "categoria": "Doce",
+    "emoji": "🥕",
+    "tempo": 60,
+    "ingredientes": [
+      "3 cenouras",
+      "3 ovos",
+      "2 xícaras de farinha",
+      "2 xícaras de açúcar",
+      "1 xícara de óleo",
+      "1 colher de fermento"
+    ],
+    "preparo": "Bata cenoura, ovos e óleo. Misture o restante e asse a 180 °C por 40 minutos."
+  },
+  {
+    "id": 5,
+    "nome": "Suco de abacaxi com hortelã",
+    "categoria": "Bebida",
+    "emoji": "🍍",
+    "tempo": 5,
+    "ingredientes": [
+      "3 fatias de abacaxi",
+      "Hortelã",
+      "500 ml de água gelada"
+    ],
+    "preparo": "Bata tudo no liquidificador e sirva."
+  },
+  {
+    "id": 6,
+    "nome": "Vitamina de banana",
+    "categoria": "Bebida",
+    "emoji": "🍌",
+    "tempo": 5,
+    "ingredientes": [
+      "2 bananas",
+      "300 ml de leite",
+      "1 colher de aveia"
+    ],
+    "preparo": "Bata tudo no liquidificador até ficar cremoso."
+  }
+]
